@@ -1,0 +1,17 @@
+[package]
+name = "TokenSnapshotContract"
+version = "1.0.0"
+authors = []
+
+[addresses]
+my_new_addr = "46b99562764edbc7c3653884abc7c6d5685db806b018c1f42561b11a9396a1ae"
+
+[dev-addresses]
+
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
